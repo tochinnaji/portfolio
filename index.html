@@ -48,7 +48,7 @@ ul{list-style:none}img{display:block}svg{width:1em;height:1em;flex:none;vertical
 #home{position:relative;isolation:isolate;overflow:hidden;border-radius:0 0 2rem 2rem;background:#c9c9c9}
 .liquid,.liquid img,.liquid canvas,.vignette{position:absolute;inset:0;width:100%;height:100%}
 .liquid{z-index:0;pointer-events:none}.liquid img{object-fit:cover}.liquid canvas{pointer-events:none}
-.vignette{z-index:1;pointer-events:none;background:linear-gradient(to bottom,rgba(255,255,255,.35),transparent,rgba(255,255,255,.35))}
+.vignette{z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(255,255,255,.72) 0%,rgba(255,255,255,.48) 55%,rgba(255,255,255,.12) 100%),linear-gradient(to bottom,rgba(255,255,255,.35),transparent,rgba(255,255,255,.35))}
 .watermark{position:absolute;inset-inline:0;bottom:7rem;z-index:1;text-align:center;pointer-events:none;user-select:none;font-size:13rem;line-height:1;font-weight:700;color:rgba(255,255,255,.4);letter-spacing:-.065em}
 .hero-grid{position:relative;z-index:2;display:flex;flex-direction:column;gap:2rem;padding:7rem 1.25rem 5rem}
 .hero-left{display:flex;flex-direction:column;align-items:flex-start;gap:1.75rem}
@@ -65,8 +65,8 @@ ul{list-style:none}img{display:block}svg{width:1em;height:1em;flex:none;vertical
 .status{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:.75rem;border-top:1px solid #1112;padding-block:1.25rem;font-size:.75rem;font-weight:500;text-transform:uppercase;letter-spacing:.025em;color:#1119}
 .status span:last-child{display:inline-flex;gap:.5rem}
 #about{display:grid;grid-template-columns:1fr;align-items:start;gap:1.5rem;padding-block:5rem}
-.about-photo{position:relative;width:min(100%,24rem);aspect-ratio:4/3;overflow:hidden;border:1px solid var(--line);border-radius:1.5rem;background:var(--surface)}
-.about-photo img{width:100%;height:100%;object-fit:cover;object-position:center 35%}
+.about-photo{position:relative;width:min(100%,24rem);aspect-ratio:3/2;overflow:hidden;border:1px solid var(--line);border-radius:1.5rem;background:var(--surface)}
+.about-photo img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
 .about-copy{display:flex;flex-direction:column;gap:1.75rem}
 .about-copy>.eyebrow{margin-bottom:.25rem}
 .about-copy>p{max-width:60ch;font-size:1.125rem;line-height:1.6;color:#111b}
@@ -160,7 +160,7 @@ input:focus,textarea:focus{background:white;border-color:#1115}textarea{resize:n
  .hero-grid{display:grid;min-height:100lvh;grid-template-columns:repeat(12,1fr);gap:2.5rem;padding:9rem 2rem 7rem;align-items:center}
  .hero-left{grid-column:span 10}
  #about{grid-template-columns:.85fr 1.15fr;align-items:center;gap:5rem;padding-block:7rem}
- .about-photo{width:100%;max-width:none;aspect-ratio:4/3}
+ .about-photo{width:100%;max-width:none;aspect-ratio:3/2}
  #works{padding-bottom:7rem}
  .footer-cols{grid-template-columns:1.2fr 1fr 1fr}
  .footer-inner{padding-top:6rem}.footer-cta{flex-direction:row;align-items:flex-end;justify-content:space-between}
@@ -174,7 +174,7 @@ input:focus,textarea:focus{background:white;border-color:#1115}textarea{resize:n
  .overlay-nav button:hover,.overlay-nav button:hover small{color:white}
  .contact-option:hover{transform:translateY(-2px);background:#e3e2df}
 }
-@media(max-width:639px){.menu-text,.status .middle{display:none}.watermark,.footer-watermark{font-size:5.3rem}.hero-title{font-size:2.25rem}}
+@media(max-width:639px){.menu-text,.status .middle{display:none}.watermark,.footer-watermark{font-size:5.3rem}.hero-title{font-size:2.25rem}.work-preview:after{background:linear-gradient(180deg,#08090945 0%,#08090932 28%,#080909d1 54%,#0a0a0a 100%)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal,.hero-reveal,.word,.line-clip .line-inner{opacity:1!important;transform:none!important}}
 </style>
 </head>
@@ -193,7 +193,7 @@ input:focus,textarea:focus{background:white;border-color:#1115}textarea{resize:n
    <li><button data-contact>Contact</button></li>
   </ul></nav>
   <div class="header-tools"><div class="clock"><span class="muted">Local time</span><b class="time">9:41am</b><span class="sep">•</span><b class="date">12 March, 2025</b></div>
-   <button class="menu-btn" id="menu-open" aria-haspopup="dialog" aria-controls="nav-overlay" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span class="menu-text">Menu</span></button>
+   <button class="menu-btn" id="menu-open" aria-label="Open navigation menu" aria-haspopup="dialog" aria-controls="nav-overlay" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span class="menu-text">Menu</span></button>
   </div>
  </div>
 </header>
