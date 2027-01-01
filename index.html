@@ -48,10 +48,11 @@ ul{list-style:none}img{display:block}svg{width:1em;height:1em;flex:none;vertical
 #home{position:relative;isolation:isolate;overflow:hidden;border-radius:0 0 2rem 2rem;background:#c9c9c9}
 .liquid,.liquid img,.liquid canvas,.vignette{position:absolute;inset:0;width:100%;height:100%}
 .liquid{z-index:0;pointer-events:none}.liquid img{object-fit:cover}.liquid canvas{pointer-events:none}
-.vignette{z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(255,255,255,.72) 0%,rgba(255,255,255,.48) 55%,rgba(255,255,255,.12) 100%),linear-gradient(to bottom,rgba(255,255,255,.35),transparent,rgba(255,255,255,.35))}
+.vignette{z-index:1;pointer-events:none;background:transparent}
 .watermark{position:absolute;inset-inline:0;bottom:7rem;z-index:1;text-align:center;pointer-events:none;user-select:none;font-size:13rem;line-height:1;font-weight:700;color:rgba(255,255,255,.4);letter-spacing:-.065em}
 .hero-grid{position:relative;z-index:2;display:flex;flex-direction:column;gap:2rem;padding:7rem 1.25rem 5rem}
-.hero-left{display:flex;flex-direction:column;align-items:flex-start;gap:1.75rem}
+.hero-left{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:flex-start;gap:1.75rem}
+.hero-left:before{content:"";position:absolute;z-index:-1;inset:-1.25rem -1.5rem;pointer-events:none;background:radial-gradient(ellipse at 24% 44%,rgba(255,255,255,.7),rgba(255,255,255,.3) 58%,transparent 100%);filter:blur(16px)}
 .eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.875rem;font-weight:500;color:rgba(17,17,17,.7)}
 .eyebrow:before{content:"";width:.375rem;height:.375rem;border-radius:50%;background:rgba(17,17,17,.5);flex:none}
 .eyebrow.light{color:rgba(255,255,255,.7)}.eyebrow.light:before{background:rgba(255,255,255,.6)}
